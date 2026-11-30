@@ -1,0 +1,235 @@
+{
+  "format": "farcaster-sticker-pack",
+  "version": 1,
+  "id": "le-chat",
+  "name": "Le Chat",
+  "description": "A playful collection of French-themed, food, animal and everyday reaction stickers.",
+  "stickers": [
+    {
+      "id": "bibimbap",
+      "name": "bibimbap",
+      "alt": "bibimbap sticker",
+      "url": "https://red-geographical-clownfish-714.mypinata.cloud/ipfs/bafybeicluxre4kvsk5us2rdiudflxy2p4e5hy2tzena2foy562usn4qlwu/bibimbap.webp",
+      "mimeType": "image/webp",
+      "width": 512,
+      "height": 512,
+      "sha256": "3fc421a3ccbca486f05ac390b8f47768fae084a7e1b5c51060ff6bc039a9bd04",
+      "tags": [
+        "food",
+        "korean food",
+        "meal"
+      ]
+    },
+    {
+      "id": "bidet",
+      "name": "bidet",
+      "alt": "bidet sticker",
+      "url": "https://red-geographical-clownfish-714.mypinata.cloud/ipfs/bafybeicluxre4kvsk5us2rdiudflxy2p4e5hy2tzena2foy562usn4qlwu/bidet.webp",
+      "mimeType": "image/webp",
+      "width": 512,
+      "height": 512,
+      "sha256": "46f4faacd9833102323ce25df5a85dfaf837de2db6dfaa900bee8c37f8ff4598",
+      "tags": [
+        "bathroom",
+        "french culture",
+        "humor"
+      ]
+    },
+    {
+      "id": "costco",
+      "name": "Costco",
+      "alt": "Costco sticker",
+      "url": "https://red-geographical-clownfish-714.mypinata.cloud/ipfs/bafybeicluxre4kvsk5us2rdiudflxy2p4e5hy2tzena2foy562usn4qlwu/Costco.webp",
+      "mimeType": "image/webp",
+      "width": 503,
+      "height": 512,
+      "sha256": "1daceb1d15b27c3d9914193d49034b2f142fa1143df66759a2adb8ebf0e1ce5b",
+      "tags": [
+        "shopping",
+        "retail",
+        "humor"
+      ]
+    },
+    {
+      "id": "croissant",
+      "name": "Croissant",
+      "alt": "Croissant sticker",
+      "url": "https://red-geographical-clownfish-714.mypinata.cloud/ipfs/bafybeicluxre4kvsk5us2rdiudflxy2p4e5hy2tzena2foy562usn4qlwu/Croissant.webp",
+      "mimeType": "image/webp",
+      "width": 478,
+      "height": 512,
+      "sha256": "147d301eecc9d8007a66a7bcdcc99cc1264f8c40915debc8040025f5ec516165",
+      "tags": [
+        "food",
+        "french culture",
+        "breakfast"
+      ]
+    },
+    {
+      "id": "gendarmerie",
+      "name": "Gendarmerie",
+      "alt": "Gendarmerie sticker",
+      "url": "https://red-geographical-clownfish-714.mypinata.cloud/ipfs/bafybeicluxre4kvsk5us2rdiudflxy2p4e5hy2tzena2foy562usn4qlwu/Gendarmerie.webp",
+      "mimeType": "image/webp",
+      "width": 512,
+      "height": 512,
+      "sha256": "19df37454e820de6e5f95426283090c7fb5b98d02827f98d246b8568907843ba",
+      "tags": [
+        "police",
+        "france",
+        "authority"
+      ]
+    },
+    {
+      "id": "la-jeunesse",
+      "name": "La jeunesse",
+      "alt": "La jeunesse sticker",
+      "url": "https://red-geographical-clownfish-714.mypinata.cloud/ipfs/bafybeicluxre4kvsk5us2rdiudflxy2p4e5hy2tzena2foy562usn4qlwu/La%20jeunesse.webp",
+      "mimeType": "image/webp",
+      "width": 512,
+      "height": 512,
+      "sha256": "758e313e4b15384db2576f04fd09e6a4ce500a028ee881194accfe5c5c28d1c6",
+      "tags": [
+        "youth",
+        "france",
+        "society"
+      ]
+    },
+    {
+      "id": "le-chat",
+      "name": "le chat",
+      "alt": "le chat sticker",
+      "url": "https://red-geographical-clownfish-714.mypinata.cloud/ipfs/bafybeicluxre4kvsk5us2rdiudflxy2p4e5hy2tzena2foy562usn4qlwu/le%20chat.webp",
+      "mimeType": "image/webp",
+      "width": 512,
+      "height": 512,
+      "sha256": "d6c2d0967c7157d878b251240692518c9d1021ea7f6bfbd992981e4e58cb268b",
+      "tags": [
+        "cat",
+        "animal",
+        "reaction"
+      ]
+    },
+    {
+      "id": "le-coq",
+      "name": "Le Coq",
+      "alt": "Le Coq sticker",
+      "url": "https://red-geographical-clownfish-714.mypinata.cloud/ipfs/bafybeicluxre4kvsk5us2rdiudflxy2p4e5hy2tzena2foy562usn4qlwu/Le%20Coq.webp",
+      "mimeType": "image/webp",
+      "width": 512,
+      "height": 512,
+      "sha256": "377cbda9be9d2cfaa0f69f6b5412649528ec7511b675b9bc10d97aa261b59b17",
+      "tags": [
+        "rooster",
+        "france",
+        "animal"
+      ]
+    },
+    {
+      "id": "le-crabe",
+      "name": "Le crabe",
+      "alt": "Le crabe sticker",
+      "url": "https://red-geographical-clownfish-714.mypinata.cloud/ipfs/bafybeicluxre4kvsk5us2rdiudflxy2p4e5hy2tzena2foy562usn4qlwu/Le%20crabe.webp",
+      "mimeType": "image/webp",
+      "width": 512,
+      "height": 485,
+      "sha256": "5ffb6c25321d75ac8ca72bda4d1b185fc8d9580bfa61167920683e7c8a4c74bf",
+      "tags": [
+        "crab",
+        "animal",
+        "humor"
+      ]
+    },
+    {
+      "id": "non",
+      "name": "non",
+      "alt": "non sticker",
+      "url": "https://red-geographical-clownfish-714.mypinata.cloud/ipfs/bafybeicluxre4kvsk5us2rdiudflxy2p4e5hy2tzena2foy562usn4qlwu/non.webp",
+      "mimeType": "image/webp",
+      "width": 512,
+      "height": 512,
+      "sha256": "5ad8af0dea7b7356a6e6d4f2c240edfbc4eee52ddf4f41e946a348125fade139",
+      "tags": [
+        "no",
+        "refusal",
+        "reaction"
+      ]
+    },
+    {
+      "id": "pizza",
+      "name": "pizza",
+      "alt": "pizza sticker",
+      "url": "https://red-geographical-clownfish-714.mypinata.cloud/ipfs/bafybeicluxre4kvsk5us2rdiudflxy2p4e5hy2tzena2foy562usn4qlwu/pizza.webp",
+      "mimeType": "image/webp",
+      "width": 493,
+      "height": 512,
+      "sha256": "d927416b7c7b6ca15593155ec3658ce27c970c41fda8cb770973f9fa57e9d3e2",
+      "tags": [
+        "food",
+        "pizza",
+        "meal"
+      ]
+    },
+    {
+      "id": "qui",
+      "name": "qui",
+      "alt": "qui sticker",
+      "url": "https://red-geographical-clownfish-714.mypinata.cloud/ipfs/bafybeicluxre4kvsk5us2rdiudflxy2p4e5hy2tzena2foy562usn4qlwu/qui.webp",
+      "mimeType": "image/webp",
+      "width": 512,
+      "height": 512,
+      "sha256": "12dda6e281af91cccaa88eff9fcd1375a5878622d494b1b6cc9dd75a177c485f",
+      "tags": [
+        "who",
+        "question",
+        "reaction"
+      ]
+    },
+    {
+      "id": "santa",
+      "name": "santa",
+      "alt": "santa sticker",
+      "url": "https://red-geographical-clownfish-714.mypinata.cloud/ipfs/bafybeicluxre4kvsk5us2rdiudflxy2p4e5hy2tzena2foy562usn4qlwu/santa.webp",
+      "mimeType": "image/webp",
+      "width": 475,
+      "height": 512,
+      "sha256": "3f91d4695e8dd9546f985bdad3a9412e15e2aa6783af21436b70fb380639cbaa",
+      "tags": [
+        "christmas",
+        "santa",
+        "holiday"
+      ]
+    },
+    {
+      "id": "toilet",
+      "name": "toilet",
+      "alt": "toilet sticker",
+      "url": "https://red-geographical-clownfish-714.mypinata.cloud/ipfs/bafybeicluxre4kvsk5us2rdiudflxy2p4e5hy2tzena2foy562usn4qlwu/toilet.webp",
+      "mimeType": "image/webp",
+      "width": 512,
+      "height": 512,
+      "sha256": "82a5de6f7fe49ec98e0ed0538b456f72ab5cec832f3911e9240aa9d13d1ef525",
+      "tags": [
+        "bathroom",
+        "toilet",
+        "humor"
+      ]
+    },
+    {
+      "id": "vendeur-de-voitures",
+      "name": "Vendeur de voitures",
+      "alt": "Vendeur de voitures sticker",
+      "url": "https://red-geographical-clownfish-714.mypinata.cloud/ipfs/bafybeicluxre4kvsk5us2rdiudflxy2p4e5hy2tzena2foy562usn4qlwu/Vendeur%20de%20voitures.webp",
+      "mimeType": "image/webp",
+      "width": 512,
+      "height": 512,
+      "sha256": "4be7f1b4b176306602bc751003cb0846436728f89c18707027d24d25881de35e",
+      "tags": [
+        "car sales",
+        "cars",
+        "sales",
+        "humor"
+      ]
+    }
+  ]
+}
