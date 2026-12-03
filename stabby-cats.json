@@ -1,0 +1,255 @@
+{
+  "format": "farcaster-sticker-pack",
+  "version": 1,
+  "id": "stabby-cats",
+  "name": "Stabby Cats",
+  "description": "A collection of Stabby Cats reaction stickers.",
+  "author": {
+    "name": "Njal"
+  },
+  "stickers": [
+    {
+      "id": "bunker-mode",
+      "name": "Bunker mode",
+      "alt": "Bunker mode",
+      "url": "https://red-geographical-clownfish-714.mypinata.cloud/ipfs/bafybeiaravux5yr4jcawgzzx5owhtun2hgiwr3xlq3m7g57cyugsau4ske/Bunker%20mode.webp",
+      "mimeType": "image/webp",
+      "width": 512,
+      "height": 512,
+      "sha256": "2d1300f67320ffbf0c596c8c5ef6d0471c5b7a20ce0a901a96094e3157b12cd4",
+      "tags": [
+        "bunker",
+        "mode"
+      ]
+    },
+    {
+      "id": "club",
+      "name": "Club",
+      "alt": "Club",
+      "url": "https://red-geographical-clownfish-714.mypinata.cloud/ipfs/bafybeiaravux5yr4jcawgzzx5owhtun2hgiwr3xlq3m7g57cyugsau4ske/Club.webp",
+      "mimeType": "image/webp",
+      "width": 512,
+      "height": 512,
+      "sha256": "23386844eeb1f94c50f762cd5c51193599e76c30760dc07e1d4421429c919c5c",
+      "tags": [
+        "club"
+      ]
+    },
+    {
+      "id": "crab",
+      "name": "Crab",
+      "alt": "Crab",
+      "url": "https://red-geographical-clownfish-714.mypinata.cloud/ipfs/bafybeiaravux5yr4jcawgzzx5owhtun2hgiwr3xlq3m7g57cyugsau4ske/Crab.webp",
+      "mimeType": "image/webp",
+      "width": 492,
+      "height": 512,
+      "sha256": "31ea4bee80288bad2e71d546a912c40bea795bcb47e5559dda28e67569e20fba",
+      "tags": [
+        "crab"
+      ]
+    },
+    {
+      "id": "drunk-gm",
+      "name": "Drunk GM",
+      "alt": "Drunk GM",
+      "url": "https://red-geographical-clownfish-714.mypinata.cloud/ipfs/bafybeiaravux5yr4jcawgzzx5owhtun2hgiwr3xlq3m7g57cyugsau4ske/Drunk%20GM.webp",
+      "mimeType": "image/webp",
+      "width": 512,
+      "height": 512,
+      "sha256": "1ca5282879e73602c67816a3c48c1aecb7ad0af940a4b18806abf96fad94cb46",
+      "tags": [
+        "drunk",
+        "gm"
+      ]
+    },
+    {
+      "id": "flipping-finger",
+      "name": "Flipping Finger",
+      "alt": "Flipping Finger",
+      "url": "https://red-geographical-clownfish-714.mypinata.cloud/ipfs/bafybeiaravux5yr4jcawgzzx5owhtun2hgiwr3xlq3m7g57cyugsau4ske/fipping%20finger.webp",
+      "mimeType": "image/webp",
+      "width": 492,
+      "height": 512,
+      "sha256": "31d6ee02a0483e0bd74d3e4cbc3b4a78bcb347c2f58919980ef7cf94d24f04c0",
+      "tags": [
+        "flipping",
+        "finger"
+      ]
+    },
+    {
+      "id": "gm",
+      "name": "GM",
+      "alt": "GM",
+      "url": "https://red-geographical-clownfish-714.mypinata.cloud/ipfs/bafybeiaravux5yr4jcawgzzx5owhtun2hgiwr3xlq3m7g57cyugsau4ske/GM.webp",
+      "mimeType": "image/webp",
+      "width": 512,
+      "height": 512,
+      "sha256": "3bb862191563c543d49bbf7568eeab5a9f2a81895b0fcd577dd542d74f732ff8",
+      "tags": [
+        "gm"
+      ]
+    },
+    {
+      "id": "ketchup",
+      "name": "Ketchup",
+      "alt": "Ketchup",
+      "url": "https://red-geographical-clownfish-714.mypinata.cloud/ipfs/bafybeiaravux5yr4jcawgzzx5owhtun2hgiwr3xlq3m7g57cyugsau4ske/Ketchup.webp",
+      "mimeType": "image/webp",
+      "width": 512,
+      "height": 512,
+      "sha256": "045f311c800ef7040353984d5bf29087d57e30391dff129c8d13be3475e3a22d",
+      "tags": [
+        "ketchup"
+      ]
+    },
+    {
+      "id": "love-it",
+      "name": "Love it",
+      "alt": "Love it",
+      "url": "https://red-geographical-clownfish-714.mypinata.cloud/ipfs/bafybeiaravux5yr4jcawgzzx5owhtun2hgiwr3xlq3m7g57cyugsau4ske/Love%20it.webp",
+      "mimeType": "image/webp",
+      "width": 512,
+      "height": 512,
+      "sha256": "eae1c47d78b5d4eb493d6c51eea50d1003211b24a09c583ac482daea0764a8ac",
+      "tags": [
+        "love",
+        "it"
+      ]
+    },
+    {
+      "id": "love-nature",
+      "name": "Love nature",
+      "alt": "Love nature",
+      "url": "https://red-geographical-clownfish-714.mypinata.cloud/ipfs/bafybeiaravux5yr4jcawgzzx5owhtun2hgiwr3xlq3m7g57cyugsau4ske/Love%20nature.webp",
+      "mimeType": "image/webp",
+      "width": 512,
+      "height": 512,
+      "sha256": "3b7a810d1966933eb4bdf30e29d56cfcf5cc991435a961aaed66e5f670451a69",
+      "tags": [
+        "love",
+        "nature"
+      ]
+    },
+    {
+      "id": "love-puppies",
+      "name": "Love puppies",
+      "alt": "Love puppies",
+      "url": "https://red-geographical-clownfish-714.mypinata.cloud/ipfs/bafybeiaravux5yr4jcawgzzx5owhtun2hgiwr3xlq3m7g57cyugsau4ske/Love%20puppies.webp",
+      "mimeType": "image/webp",
+      "width": 512,
+      "height": 512,
+      "sha256": "2a0f961002ae201dc57b7d5503c8f2ad449c9d1c8a64c19353b24f1e1ee61017",
+      "tags": [
+        "love",
+        "puppies"
+      ]
+    },
+    {
+      "id": "nails",
+      "name": "nails",
+      "alt": "nails",
+      "url": "https://red-geographical-clownfish-714.mypinata.cloud/ipfs/bafybeiaravux5yr4jcawgzzx5owhtun2hgiwr3xlq3m7g57cyugsau4ske/nails.webp",
+      "mimeType": "image/webp",
+      "width": 498,
+      "height": 512,
+      "sha256": "6f1e2f3be86873d6ef8c6bd768aa8fce9a2d3eaeb75640be6d2b02a1b8fb9281",
+      "tags": [
+        "nails"
+      ]
+    },
+    {
+      "id": "nsfh",
+      "name": "NSFH",
+      "alt": "NSFH",
+      "url": "https://red-geographical-clownfish-714.mypinata.cloud/ipfs/bafybeiaravux5yr4jcawgzzx5owhtun2hgiwr3xlq3m7g57cyugsau4ske/NSFH.webp",
+      "mimeType": "image/webp",
+      "width": 512,
+      "height": 512,
+      "sha256": "7dece1a87331540897fdf468d5a6e60f8659bff50abfeaae0d6a58f7bed82f95",
+      "tags": [
+        "nsfh"
+      ]
+    },
+    {
+      "id": "puke",
+      "name": "Puke",
+      "alt": "Puke",
+      "url": "https://red-geographical-clownfish-714.mypinata.cloud/ipfs/bafybeiaravux5yr4jcawgzzx5owhtun2hgiwr3xlq3m7g57cyugsau4ske/Puke.webp",
+      "mimeType": "image/webp",
+      "width": 512,
+      "height": 512,
+      "sha256": "adb7b0e6554f141b3df2f9ec05e27c2d0584405decba4890975279401711f077",
+      "tags": [
+        "puke"
+      ]
+    },
+    {
+      "id": "puppy-love",
+      "name": "puppy love",
+      "alt": "puppy love",
+      "url": "https://red-geographical-clownfish-714.mypinata.cloud/ipfs/bafybeiaravux5yr4jcawgzzx5owhtun2hgiwr3xlq3m7g57cyugsau4ske/puppy%20love.webp",
+      "mimeType": "image/webp",
+      "width": 512,
+      "height": 512,
+      "sha256": "4cf39bb68a47b04f0346e15bc7f8da1f805ad450081ece9db66866630d233059",
+      "tags": [
+        "puppy",
+        "love"
+      ]
+    },
+    {
+      "id": "siskse",
+      "name": "Siskse",
+      "alt": "Siskse",
+      "url": "https://red-geographical-clownfish-714.mypinata.cloud/ipfs/bafybeiaravux5yr4jcawgzzx5owhtun2hgiwr3xlq3m7g57cyugsau4ske/Siskse.webp",
+      "mimeType": "image/webp",
+      "width": 492,
+      "height": 512,
+      "sha256": "39ec170f7b8709ed3bc112227a195eb3d364b37b285bf0d7eae622c5c5a28031",
+      "tags": [
+        "siskse"
+      ]
+    },
+    {
+      "id": "stabby-cat",
+      "name": "Stabby Cat",
+      "alt": "Stabby Cat",
+      "url": "https://red-geographical-clownfish-714.mypinata.cloud/ipfs/bafybeiaravux5yr4jcawgzzx5owhtun2hgiwr3xlq3m7g57cyugsau4ske/Stabby%20Cat.webp",
+      "mimeType": "image/webp",
+      "width": 492,
+      "height": 512,
+      "sha256": "c74d5fd0ab8ef50cd3dbf5b02937bb4703a69f8f30d6eafb852e43c50f578e70",
+      "tags": [
+        "stabby",
+        "cat"
+      ]
+    },
+    {
+      "id": "startup-alert",
+      "name": "Startup alert",
+      "alt": "Startup alert",
+      "url": "https://red-geographical-clownfish-714.mypinata.cloud/ipfs/bafybeiaravux5yr4jcawgzzx5owhtun2hgiwr3xlq3m7g57cyugsau4ske/Startup%20alert.webp",
+      "mimeType": "image/webp",
+      "width": 512,
+      "height": 512,
+      "sha256": "d2181b3d5a20579dd3450f50927920e85aa85a4bd07b1ee2dcc6ddf8ba6188d3",
+      "tags": [
+        "startup",
+        "alert"
+      ]
+    },
+    {
+      "id": "toilet",
+      "name": "toilet",
+      "alt": "toilet",
+      "url": "https://red-geographical-clownfish-714.mypinata.cloud/ipfs/bafybeiaravux5yr4jcawgzzx5owhtun2hgiwr3xlq3m7g57cyugsau4ske/toilet.webp",
+      "mimeType": "image/webp",
+      "width": 512,
+      "height": 512,
+      "sha256": "bf9d8f35a3043ae223e2ec8fc35ad2c1bb9e8cf8485c8ef376878f739940a9bd",
+      "tags": [
+        "toilet"
+      ]
+    }
+  ]
+}
