@@ -1,0 +1,371 @@
+{
+  "format": "farcaster-sticker-pack",
+  "version": 1,
+  "id": "dogs",
+  "name": "Dogs",
+  "description": "A collection of Dogs reaction stickers.",
+  "author": {
+    "name": "Njal"
+  },
+  "stickers": [
+    {
+      "id": "anti-ananas-pizza",
+      "name": "anti ananas pizza",
+      "alt": "anti ananas pizza",
+      "url": "https://red-geographical-clownfish-714.mypinata.cloud/ipfs/bafybeia6ztpm4ti6kqn3syj2y3z6gu3dfwspy2edr7jtwyedo5nbjeu3mi/anti%20ananas%20pizza.webp",
+      "mimeType": "image/webp",
+      "width": 512,
+      "height": 512,
+      "sha256": "1751ddf6d7e2936aa998fa200d16ac8faf80385de32b4ca541fbec46bb73aa46",
+      "tags": [
+        "anti",
+        "ananas",
+        "pizza"
+      ]
+    },
+    {
+      "id": "balaclava1",
+      "name": "balaclava1",
+      "alt": "balaclava1",
+      "url": "https://red-geographical-clownfish-714.mypinata.cloud/ipfs/bafybeia6ztpm4ti6kqn3syj2y3z6gu3dfwspy2edr7jtwyedo5nbjeu3mi/balaclava1.webp",
+      "mimeType": "image/webp",
+      "width": 512,
+      "height": 512,
+      "sha256": "6ee330ceab2eef9efa309e73d39b64d927fee5a2446d33927b4562a0df7fba9d",
+      "tags": [
+        "balaclava1"
+      ]
+    },
+    {
+      "id": "barbeque-saus",
+      "name": "barbeque saus",
+      "alt": "barbeque saus",
+      "url": "https://red-geographical-clownfish-714.mypinata.cloud/ipfs/bafybeia6ztpm4ti6kqn3syj2y3z6gu3dfwspy2edr7jtwyedo5nbjeu3mi/barbeque%20saus.webp",
+      "mimeType": "image/webp",
+      "width": 512,
+      "height": 341,
+      "sha256": "a5f3bd0fcaf7726057571e027ccea554ab9feab41b9af9855efffcf5ca43b8f0",
+      "tags": [
+        "barbeque",
+        "saus"
+      ]
+    },
+    {
+      "id": "chihuahua",
+      "name": "Chihuahua",
+      "alt": "Chihuahua",
+      "url": "https://red-geographical-clownfish-714.mypinata.cloud/ipfs/bafybeia6ztpm4ti6kqn3syj2y3z6gu3dfwspy2edr7jtwyedo5nbjeu3mi/Chihuahua.webp",
+      "mimeType": "image/webp",
+      "width": 512,
+      "height": 512,
+      "sha256": "3a5a865feff577723af79f70194337b0172ce029f5472626c742f974105c88f3",
+      "tags": [
+        "chihuahua"
+      ]
+    },
+    {
+      "id": "dog-love-cat",
+      "name": "dog love cat",
+      "alt": "dog love cat",
+      "url": "https://red-geographical-clownfish-714.mypinata.cloud/ipfs/bafybeia6ztpm4ti6kqn3syj2y3z6gu3dfwspy2edr7jtwyedo5nbjeu3mi/dog%20love%20cat.webp",
+      "mimeType": "image/webp",
+      "width": 512,
+      "height": 468,
+      "sha256": "8cff967682bdd563f6b800b7e3b1dbe2b975b26fb139c22568ec921fadfe458b",
+      "tags": [
+        "dog",
+        "love",
+        "cat"
+      ]
+    },
+    {
+      "id": "eating",
+      "name": "eating",
+      "alt": "eating",
+      "url": "https://red-geographical-clownfish-714.mypinata.cloud/ipfs/bafybeia6ztpm4ti6kqn3syj2y3z6gu3dfwspy2edr7jtwyedo5nbjeu3mi/eating.webp",
+      "mimeType": "image/webp",
+      "width": 512,
+      "height": 512,
+      "sha256": "f915630419154eb050838ef0652468adff3e23861f3eb38c1df283d749c6c539",
+      "tags": [
+        "eating"
+      ]
+    },
+    {
+      "id": "eyes",
+      "name": "eyes",
+      "alt": "eyes",
+      "url": "https://red-geographical-clownfish-714.mypinata.cloud/ipfs/bafybeia6ztpm4ti6kqn3syj2y3z6gu3dfwspy2edr7jtwyedo5nbjeu3mi/eyes.webp",
+      "mimeType": "image/webp",
+      "width": 512,
+      "height": 512,
+      "sha256": "147e3fa138243ac0d295eac9c0b7f70279448ecdf8b1a9ea103c39caef8d41a7",
+      "tags": [
+        "eyes"
+      ]
+    },
+    {
+      "id": "fuck-off",
+      "name": "fuck off",
+      "alt": "fuck off",
+      "url": "https://red-geographical-clownfish-714.mypinata.cloud/ipfs/bafybeia6ztpm4ti6kqn3syj2y3z6gu3dfwspy2edr7jtwyedo5nbjeu3mi/fuck%20off.webp",
+      "mimeType": "image/webp",
+      "width": 512,
+      "height": 512,
+      "sha256": "29d56edc4a26e5bd2c3fb8f85dd33c9c356049b44a61097910572e668c1fa52f",
+      "tags": [
+        "fuck",
+        "off"
+      ]
+    },
+    {
+      "id": "gm-dog1",
+      "name": "GM dog1",
+      "alt": "GM dog1",
+      "url": "https://red-geographical-clownfish-714.mypinata.cloud/ipfs/bafybeia6ztpm4ti6kqn3syj2y3z6gu3dfwspy2edr7jtwyedo5nbjeu3mi/GM%20dog1.webp",
+      "mimeType": "image/webp",
+      "width": 512,
+      "height": 512,
+      "sha256": "1e235dd6af6120b01d9930ef7c1aa9dc0788d65420f804c55e88a13d0f618093",
+      "tags": [
+        "gm",
+        "dog1"
+      ]
+    },
+    {
+      "id": "gm-dog2",
+      "name": "GM dog2",
+      "alt": "GM dog2",
+      "url": "https://red-geographical-clownfish-714.mypinata.cloud/ipfs/bafybeia6ztpm4ti6kqn3syj2y3z6gu3dfwspy2edr7jtwyedo5nbjeu3mi/GM%20dog2.webp",
+      "mimeType": "image/webp",
+      "width": 512,
+      "height": 512,
+      "sha256": "11e1fe0d89f93512a7a4e28fa03deb9ae017ffc21fefe66407f69cbca5f15dc1",
+      "tags": [
+        "gm",
+        "dog2"
+      ]
+    },
+    {
+      "id": "gm-dog3",
+      "name": "GM dog3",
+      "alt": "GM dog3",
+      "url": "https://red-geographical-clownfish-714.mypinata.cloud/ipfs/bafybeia6ztpm4ti6kqn3syj2y3z6gu3dfwspy2edr7jtwyedo5nbjeu3mi/GM%20dog3.webp",
+      "mimeType": "image/webp",
+      "width": 512,
+      "height": 468,
+      "sha256": "962583768739aa801bce66365aa8b4c3d63b9af350bc7b64b53a85611772f7d0",
+      "tags": [
+        "gm",
+        "dog3"
+      ]
+    },
+    {
+      "id": "gm-dog4",
+      "name": "GM dog4",
+      "alt": "GM dog4",
+      "url": "https://red-geographical-clownfish-714.mypinata.cloud/ipfs/bafybeia6ztpm4ti6kqn3syj2y3z6gu3dfwspy2edr7jtwyedo5nbjeu3mi/GM%20dog4.webp",
+      "mimeType": "image/webp",
+      "width": 512,
+      "height": 512,
+      "sha256": "655c86ca58ce6ef715620d243657152c3fff2061120e3f3f13688cb48abc5441",
+      "tags": [
+        "gm",
+        "dog4"
+      ]
+    },
+    {
+      "id": "goodbye-sneaker",
+      "name": "goodbye sneaker",
+      "alt": "goodbye sneaker",
+      "url": "https://red-geographical-clownfish-714.mypinata.cloud/ipfs/bafybeia6ztpm4ti6kqn3syj2y3z6gu3dfwspy2edr7jtwyedo5nbjeu3mi/goodbye%20sneaker.webp",
+      "mimeType": "image/webp",
+      "width": 512,
+      "height": 468,
+      "sha256": "81f35180e2a0eb0cd8597b383e6b13764028696792afb128da5ea8212f545315",
+      "tags": [
+        "goodbye",
+        "sneaker"
+      ]
+    },
+    {
+      "id": "happy-dog",
+      "name": "happy dog",
+      "alt": "happy dog",
+      "url": "https://red-geographical-clownfish-714.mypinata.cloud/ipfs/bafybeia6ztpm4ti6kqn3syj2y3z6gu3dfwspy2edr7jtwyedo5nbjeu3mi/happy%20dog.webp",
+      "mimeType": "image/webp",
+      "width": 512,
+      "height": 512,
+      "sha256": "c6f635304199b128e99b5d05b6749293765b3a339515f7ecb7cec81e40f3c2f6",
+      "tags": [
+        "happy",
+        "dog"
+      ]
+    },
+    {
+      "id": "humping-dog",
+      "name": "humping dog",
+      "alt": "humping dog",
+      "url": "https://red-geographical-clownfish-714.mypinata.cloud/ipfs/bafybeia6ztpm4ti6kqn3syj2y3z6gu3dfwspy2edr7jtwyedo5nbjeu3mi/humping%20dog.webp",
+      "mimeType": "image/webp",
+      "width": 512,
+      "height": 512,
+      "sha256": "65f75f30dfa069f123e1f24b92eda5720769c195a6248e4cf0e74ba73631f16f",
+      "tags": [
+        "humping",
+        "dog"
+      ]
+    },
+    {
+      "id": "hunting-cat",
+      "name": "hunting cat",
+      "alt": "hunting cat",
+      "url": "https://red-geographical-clownfish-714.mypinata.cloud/ipfs/bafybeia6ztpm4ti6kqn3syj2y3z6gu3dfwspy2edr7jtwyedo5nbjeu3mi/hunting%20cat.webp",
+      "mimeType": "image/webp",
+      "width": 512,
+      "height": 512,
+      "sha256": "b7b3e6557fe596aea1c55f0d485082cf308b8eb02d2f55b59d18025f4904d2a9",
+      "tags": [
+        "hunting",
+        "cat"
+      ]
+    },
+    {
+      "id": "its-mine-now",
+      "name": "its mine now",
+      "alt": "its mine now",
+      "url": "https://red-geographical-clownfish-714.mypinata.cloud/ipfs/bafybeia6ztpm4ti6kqn3syj2y3z6gu3dfwspy2edr7jtwyedo5nbjeu3mi/its%20mine%20now.webp",
+      "mimeType": "image/webp",
+      "width": 512,
+      "height": 512,
+      "sha256": "fbce0c46ba15d280e60bfd62085b0c43b14fa0482a710589300c32be10331d52",
+      "tags": [
+        "its",
+        "mine",
+        "now"
+      ]
+    },
+    {
+      "id": "mad-dog",
+      "name": "mad dog",
+      "alt": "mad dog",
+      "url": "https://red-geographical-clownfish-714.mypinata.cloud/ipfs/bafybeia6ztpm4ti6kqn3syj2y3z6gu3dfwspy2edr7jtwyedo5nbjeu3mi/mad%20dog.webp",
+      "mimeType": "image/webp",
+      "width": 512,
+      "height": 512,
+      "sha256": "ef1b30b19f7c333a1e64d678b4a46f4ba740d382bf7b9c9824260529aab83fcc",
+      "tags": [
+        "mad",
+        "dog"
+      ]
+    },
+    {
+      "id": "mud",
+      "name": "mud",
+      "alt": "mud",
+      "url": "https://red-geographical-clownfish-714.mypinata.cloud/ipfs/bafybeia6ztpm4ti6kqn3syj2y3z6gu3dfwspy2edr7jtwyedo5nbjeu3mi/mud.webp",
+      "mimeType": "image/webp",
+      "width": 512,
+      "height": 493,
+      "sha256": "d6b464d6377b693fd877c3430e6d9709bbadca25a7736cefd5514da18a53b753",
+      "tags": [
+        "mud"
+      ]
+    },
+    {
+      "id": "nsfc",
+      "name": "nsfc",
+      "alt": "nsfc",
+      "url": "https://red-geographical-clownfish-714.mypinata.cloud/ipfs/bafybeia6ztpm4ti6kqn3syj2y3z6gu3dfwspy2edr7jtwyedo5nbjeu3mi/nsfc.webp",
+      "mimeType": "image/webp",
+      "width": 512,
+      "height": 341,
+      "sha256": "876fa2801f2dde080c2f830aa0f4cee6102fc065e16de4ad7fe17f23d343088f",
+      "tags": [
+        "nsfc"
+      ]
+    },
+    {
+      "id": "pizza",
+      "name": "pizza",
+      "alt": "pizza",
+      "url": "https://red-geographical-clownfish-714.mypinata.cloud/ipfs/bafybeia6ztpm4ti6kqn3syj2y3z6gu3dfwspy2edr7jtwyedo5nbjeu3mi/pizza.webp",
+      "mimeType": "image/webp",
+      "width": 512,
+      "height": 512,
+      "sha256": "b7dc457c20e9fe4d4ef87fe0b705b5a6e882519fa57691a6c0597cd1f129e0e8",
+      "tags": [
+        "pizza"
+      ]
+    },
+    {
+      "id": "playing-dog",
+      "name": "playing dog",
+      "alt": "playing dog",
+      "url": "https://red-geographical-clownfish-714.mypinata.cloud/ipfs/bafybeia6ztpm4ti6kqn3syj2y3z6gu3dfwspy2edr7jtwyedo5nbjeu3mi/playing%20dog.webp",
+      "mimeType": "image/webp",
+      "width": 479,
+      "height": 512,
+      "sha256": "e57359b96fc5e764251486bdaa34f1a34eaaf1d5f117c79ad48cd8997867cf76",
+      "tags": [
+        "playing",
+        "dog"
+      ]
+    },
+    {
+      "id": "playing",
+      "name": "playing",
+      "alt": "playing",
+      "url": "https://red-geographical-clownfish-714.mypinata.cloud/ipfs/bafybeia6ztpm4ti6kqn3syj2y3z6gu3dfwspy2edr7jtwyedo5nbjeu3mi/playing.webp",
+      "mimeType": "image/webp",
+      "width": 512,
+      "height": 512,
+      "sha256": "69f081fa9da3cf1eea8cd09778abb4f7245adc99b11d184fe31a76db54669f48",
+      "tags": [
+        "playing"
+      ]
+    },
+    {
+      "id": "please",
+      "name": "please",
+      "alt": "please",
+      "url": "https://red-geographical-clownfish-714.mypinata.cloud/ipfs/bafybeia6ztpm4ti6kqn3syj2y3z6gu3dfwspy2edr7jtwyedo5nbjeu3mi/please.webp",
+      "mimeType": "image/webp",
+      "width": 480,
+      "height": 512,
+      "sha256": "d1062910fb2fe49d263d335b91389b001cbf89789a529fad1a84813a486cdfd7",
+      "tags": [
+        "please"
+      ]
+    },
+    {
+      "id": "puppy",
+      "name": "puppy",
+      "alt": "puppy",
+      "url": "https://red-geographical-clownfish-714.mypinata.cloud/ipfs/bafybeia6ztpm4ti6kqn3syj2y3z6gu3dfwspy2edr7jtwyedo5nbjeu3mi/puppy.webp",
+      "mimeType": "image/webp",
+      "width": 512,
+      "height": 512,
+      "sha256": "13a959b5fd3703dc486be5a835728f525caeb287f7ef1a750e84df18d3c62120",
+      "tags": [
+        "puppy"
+      ]
+    },
+    {
+      "id": "sleeping-dog-and-cat",
+      "name": "sleeping dog and cat",
+      "alt": "sleeping dog and cat",
+      "url": "https://red-geographical-clownfish-714.mypinata.cloud/ipfs/bafybeia6ztpm4ti6kqn3syj2y3z6gu3dfwspy2edr7jtwyedo5nbjeu3mi/sleeping%20dog%20and%20cat.webp",
+      "mimeType": "image/webp",
+      "width": 512,
+      "height": 341,
+      "sha256": "cf914764eec252bd6bc5f82d0724a35c90cad3eff24535c51a6ef2c60b9e8830",
+      "tags": [
+        "sleeping",
+        "dog",
+        "and",
+        "cat"
+      ]
+    }
+  ]
+}
