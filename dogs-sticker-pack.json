@@ -5,7 +5,18 @@
   "name": "Dogs",
   "description": "A collection of Dogs reaction stickers.",
   "author": {
-    "name": "Njal"
+    "name": "Njal",
+    "fid": 352276
+  },
+  "proof": {
+    "alg": "ed25519",
+    "fid": 352276,
+    "signer": "0x155e976a112181b3b5c5f411dbe2060d7fc750679c4440d807c933172cd290c4",
+    "keyOn": "farcaster",
+    "signedAt": "2026-12-10T06:07:33.418Z",
+    "contentHash": "sha256:8456d191f940ade4ccfbd144f9c788e10262343974321478a57091cbb8b8cca1",
+    "message": "farcaster-sticker-pack v1\nauthor fid: 352276\ncontent: sha256:8456d191f940ade4ccfbd144f9c788e10262343974321478a57091cbb8b8cca1\nsigned at: 2026-12-10T06:07:33.418Z",
+    "signature": "0x6a9418cdf700b05a84c00dcf3da1ab5e3966f7a95d5d773a0709ae4c9c74fe34a1cc9f8437775fe3f3c5fe73c2250f8e8b51d9868f2b6497d764a13efa9be30d"
   },
   "stickers": [
     {
