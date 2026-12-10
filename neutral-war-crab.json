@@ -5,7 +5,18 @@
   "name": "Neutral War Crab",
   "description": "A versatile collection of neutral crab reactions, expressions and moods.",
   "author": {
-    "name": "Njal"
+    "name": "Njal",
+    "fid": 352276
+  },
+  "proof": {
+    "alg": "ed25519",
+    "fid": 352276,
+    "signer": "0x155e976a112181b3b5c5f411dbe2060d7fc750679c4440d807c933172cd290c4",
+    "keyOn": "farcaster",
+    "signedAt": "2026-12-10T06:13:43.860Z",
+    "contentHash": "sha256:219ac26da17a87ad4dd1ac62241206c64cd2bc70ac645e9943bcd1c5cec7356d",
+    "message": "farcaster-sticker-pack v1\nauthor fid: 352276\ncontent: sha256:219ac26da17a87ad4dd1ac62241206c64cd2bc70ac645e9943bcd1c5cec7356d\nsigned at: 2026-12-10T06:13:43.860Z",
+    "signature": "0xc18e65fdada162a32ad8f078ad53f093af025924f183bb547ca437cab0cd1a944d0dcd43f3bfb8cbda019a77259a4f665eab18e10c00b81130122208c70e1409"
   },
   "stickers": [
     {
