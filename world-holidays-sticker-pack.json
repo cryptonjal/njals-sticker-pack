@@ -5,7 +5,18 @@
   "name": "World Holidays Sticker Pack",
   "description": "A global collection of festive stickers celebrating holidays, traditions and cultural festivals throughout the year.",
   "author": {
-    "name": "Njal"
+    "name": "Njal",
+    "fid": 352276
+  },
+  "proof": {
+    "alg": "ed25519",
+    "fid": 352276,
+    "signer": "0x155e976a112181b3b5c5f411dbe2060d7fc750679c4440d807c933172cd290c4",
+    "keyOn": "farcaster",
+    "signedAt": "2026-12-10T06:12:45.690Z",
+    "contentHash": "sha256:bc9b53c5e0260d2c95ca96b8f0c2d968b6eee3956e61c8af31cdbe8c57db1aed",
+    "message": "farcaster-sticker-pack v1\nauthor fid: 352276\ncontent: sha256:bc9b53c5e0260d2c95ca96b8f0c2d968b6eee3956e61c8af31cdbe8c57db1aed\nsigned at: 2026-12-10T06:12:45.690Z",
+    "signature": "0xbdc3576d6f4b16274657e3ad4c8fae0dff38e1f48e1192817c1944d6c4c09a0cb8577ce98a67ff6b9e1437c2ba83004d1244f1dbd9710951ebb86c3fdcc60a03"
   },
   "stickers": [
     {
