@@ -5,7 +5,18 @@
   "name": "Stabby Cats",
   "description": "A collection of Stabby Cats reaction stickers.",
   "author": {
-    "name": "Njal"
+    "name": "Njal",
+    "fid": 352276
+  },
+  "proof": {
+    "alg": "ed25519",
+    "fid": 352276,
+    "signer": "0x155e976a112181b3b5c5f411dbe2060d7fc750679c4440d807c933172cd290c4",
+    "keyOn": "farcaster",
+    "signedAt": "2026-12-10T06:11:38.792Z",
+    "contentHash": "sha256:3c39aacb3fa832350385873281b41ff6c4ebeff4d73e1408535eefc6f7f80c31",
+    "message": "farcaster-sticker-pack v1\nauthor fid: 352276\ncontent: sha256:3c39aacb3fa832350385873281b41ff6c4ebeff4d73e1408535eefc6f7f80c31\nsigned at: 2026-12-10T06:11:38.792Z",
+    "signature": "0x01366113c5e4080fc9fd751108876fa2423b059029b65ef2b362cf62649deb9c47999817878783acfff7dcec285965c49057f1993604f1231a9da84df634120b"
   },
   "stickers": [
     {
