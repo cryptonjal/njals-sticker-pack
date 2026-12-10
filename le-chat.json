@@ -6,7 +6,18 @@
   "description": "A playful collection of French-themed, food, animal and everyday reaction stickers.",
   "author": {
     "name": "Njal",
-    "url": "https://github.com/cryptonjal"
+    "url": "https://github.com/cryptonjal",
+    "fid": 352276
+  },
+  "proof": {
+    "alg": "ed25519",
+    "fid": 352276,
+    "signer": "0x155e976a112181b3b5c5f411dbe2060d7fc750679c4440d807c933172cd290c4",
+    "keyOn": "farcaster",
+    "signedAt": "2026-12-10T06:10:03.752Z",
+    "contentHash": "sha256:8deb4e936dacc8b93fa3eb67530367d3fc49512db7a2cc645f1a549f9a2e5e15",
+    "message": "farcaster-sticker-pack v1\nauthor fid: 352276\ncontent: sha256:8deb4e936dacc8b93fa3eb67530367d3fc49512db7a2cc645f1a549f9a2e5e15\nsigned at: 2026-12-10T06:10:03.752Z",
+    "signature": "0x8eee95275444f5574e5f38fef5fc245b354ce383861ec76112207c1f8aad067596b4176c776c2373a041cbdb5e110ef1a0da7f483e1fd101c8281e6f93b5a30f"
   },
   "stickers": [
     {
