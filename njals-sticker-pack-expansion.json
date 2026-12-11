@@ -5,7 +5,18 @@
   "name": "Njal’s Sticker Pack Expansion",
   "description": "An expanded collection of reaction stickers featuring historical figures, expressions, and internet culture.",
   "author": {
-    "name": "Njal"
+    "name": "Njal",
+    "fid": 352276
+  },
+  "proof": {
+    "alg": "ed25519",
+    "fid": 352276,
+    "signer": "0x155e976a112181b3b5c5f411dbe2060d7fc750679c4440d807c933172cd290c4",
+    "keyOn": "farcaster",
+    "signedAt": "2026-12-11T17:30:54.873Z",
+    "contentHash": "sha256:d6784995010aa4646bdce28c37804c5be262a69dcd0f1d1acbc3fa004e62aa47",
+    "message": "farcaster-sticker-pack v1\nauthor fid: 352276\ncontent: sha256:d6784995010aa4646bdce28c37804c5be262a69dcd0f1d1acbc3fa004e62aa47\nsigned at: 2026-12-11T17:30:54.873Z",
+    "signature": "0x916ce9e765b07be0beeb5b8d931e677d7718176691c36e9779eea65c106d88d52cff2fdc2d96e3bddbdec162d3a22aaca749644eb9030ff71e72e7bfde0c5602"
   },
   "stickers": [
     {
